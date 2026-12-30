@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: Security reporting
-    url: https://github.com/sandro170/spts-guardian-by-alpha/blob/HEAD/SECURITY.md
+    url: https://github.com/Alpha1700/spts-guardian-by-alpha/blob/HEAD/SECURITY.md
     about: Read the private reporting instructions before sharing sensitive information.
+  - name: Discord community / Comunidad de Discord
+    url: https://discord.gg/dU5cbvhYzG
+    about: Get setup help and share ideas in English or Spanish. / Pide ayuda y propone mejoras.

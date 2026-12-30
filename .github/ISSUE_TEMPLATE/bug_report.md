@@ -9,7 +9,7 @@ title: "[Bug] "
 - [ ] I removed account names, secrets, identifiers and personal paths. / Eliminé nombres, credenciales, identificadores y rutas personales.
 - [ ] This is not a security report. / No es un informe de seguridad.
 
-For sensitive issues, see [SECURITY.md](https://github.com/sandro170/spts-guardian-by-alpha/blob/HEAD/SECURITY.md). Never attach raw logs, personal screenshots, profiles or webhook URLs.
+For sensitive issues, see [SECURITY.md](https://github.com/Alpha1700/spts-guardian-by-alpha/blob/HEAD/SECURITY.md). Never attach raw logs, personal screenshots, profiles or webhook URLs.
 
 **Environment / Entorno**
 - Release tag and package type / Versión y paquete
