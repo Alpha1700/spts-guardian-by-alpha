@@ -1,6 +1,20 @@
 # Changelog
 
-## [v1.0.0-beta.1](https://github.com/sandro170/spts-guardian-by-alpha/releases/tag/v1.0.0-beta.1) · Closed beta
+## [v1.0.0-beta.2](https://github.com/Alpha1700/spts-guardian-by-alpha/releases/tag/v1.0.0-beta.2) · Closed beta
+
+- Added a Discord community button to the sidebar, the official invitation to About and help links to the setup wizard, in English and Spanish. Guardian asks before opening the browser.
+- The invitation can be replaced in `_internal/assets/community.json` without a new build. An invite saved under About takes priority.
+- Simplified the usage wording in the app, installer and documentation.
+- Settings, calibration, history and stored credentials carry over. No training changes.
+
+### Cambios
+
+- Botón de la comunidad de Discord en la barra lateral, invitación oficial en Acerca de y enlaces de ayuda en el asistente, en español e inglés. Guardian pregunta antes de abrir el navegador.
+- La invitación se puede cambiar en `_internal/assets/community.json` sin crear otra versión. Tiene prioridad la que guardes en Acerca de.
+- Textos de uso más sencillos en la aplicación, el instalador y la documentación.
+- Se conservan los ajustes, la calibración, el historial y las credenciales. Sin cambios en el entrenamiento.
+
+## [v1.0.0-beta.1](https://github.com/Alpha1700/spts-guardian-by-alpha/releases/tag/v1.0.0-beta.1) · Closed beta
 
 ### Changes since RC3
 
@@ -42,4 +56,4 @@
 - Faltan pruebas en vivo de reconexiones y muertes consecutivas, entregas de Discord y sesiones de 24 a 72 horas. Supervisa la beta. No reinicies tu personaje para probarla.
 - Los registros técnicos, las claves de diagnóstico, los avisos del sistema y las etiquetas del juego pueden usar otros idiomas. Las actualizaciones en línea están desactivadas.
 
-[Release notes](releases/v1.0.0-beta.1.md) · [Setup](docs/INSTALLATION.md)
+[Release notes](releases/v1.0.0-beta.2.md) · [Setup](docs/INSTALLATION.md)

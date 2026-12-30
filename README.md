@@ -3,32 +3,33 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/sandro170/spts-guardian-by-alpha/releases/tag/v1.0.0-beta.1"><img src="assets/beta.svg" alt="v1.0.0-beta.1"></a>
+  <a href="https://github.com/Alpha1700/spts-guardian-by-alpha/releases/tag/v1.0.0-beta.2"><img src="assets/beta.svg" alt="v1.0.0-beta.2"></a>
   <img src="assets/windows.svg" alt="Windows x64">
   <img src="assets/language.svg" alt="English and Spanish">
-  <a href="releases/v1.0.0-beta.1.md"><img src="assets/tests.svg" alt="265 tests passed for this build"></a>
+  <a href="releases/v1.0.0-beta.2.md"><img src="assets/tests.svg" alt="284 tests passed for this build"></a>
+  <a href="https://discord.gg/dU5cbvhYzG"><img src="assets/discord.svg" alt="Join the Discord community"></a>
 </p>
 
 # SPTS Guardian
 
 **A Windows companion for Fist Strength training in Super Power Training Simulator.** Guardian reads the visible game window, tracks FS gains and checks which dumbbells are available. You can watch in observation mode or enable supervised equipment and training recovery.
 
-Developed by **Alpha** · [English guide](docs/INSTALLATION.md) · [Guía en español](docs/INSTALACION.md) · [FAQ](FAQ.md) · [Release notes](releases/v1.0.0-beta.1.md)
+Developed by **Alpha** · [English guide](docs/INSTALLATION.md) · [Guía en español](docs/INSTALACION.md) · [FAQ](FAQ.md) · [Release notes](releases/v1.0.0-beta.2.md)
 
 ## Download the closed beta
 
 <p align="center">
-  <a href="https://github.com/sandro170/spts-guardian-by-alpha/releases/download/v1.0.0-beta.1/SPTS-Guardian-v1.0-Beta-Setup.exe"><img src="assets/setup.svg" alt="Download Windows installer"></a>
+  <a href="https://github.com/Alpha1700/spts-guardian-by-alpha/releases/download/v1.0.0-beta.2/SPTS-Guardian-v1.0-Beta-Setup.exe"><img src="assets/setup.svg" alt="Download Windows installer"></a>
   &nbsp;
-  <a href="https://github.com/sandro170/spts-guardian-by-alpha/releases/download/v1.0.0-beta.1/SPTS-Guardian-v1.0-Beta-Portable.zip"><img src="assets/portable.svg" alt="Download portable ZIP"></a>
+  <a href="https://github.com/Alpha1700/spts-guardian-by-alpha/releases/download/v1.0.0-beta.2/SPTS-Guardian-v1.0-Beta-Portable.zip"><img src="assets/portable.svg" alt="Download portable ZIP"></a>
 </p>
 
-**Choose one.** Setup adds a Start menu shortcut. The portable ZIP runs after extraction. Both use the same Windows profile. These links require access to the [tagged GitHub prerelease](https://github.com/sandro170/spts-guardian-by-alpha/releases/tag/v1.0.0-beta.1) and its uploaded assets.
+**Choose one.** Setup adds a Start menu shortcut. The portable ZIP runs after extraction. Both use the same Windows profile. These links require access to the [tagged GitHub prerelease](https://github.com/Alpha1700/spts-guardian-by-alpha/releases/tag/v1.0.0-beta.2) and its uploaded assets.
 
-[SHA-256 checksums](SHA256SUMS.txt) · [Verify a download](docs/INSTALLATION.md#verify-the-file) · [All releases](https://github.com/sandro170/spts-guardian-by-alpha/releases)
+[SHA-256 checksums](SHA256SUMS.txt) · [Verify a download](docs/INSTALLATION.md#verify-the-file) · [All releases](https://github.com/Alpha1700/spts-guardian-by-alpha/releases)
 
 > [!WARNING]
-> This beta is unsigned. Verify your download before opening it. Use automation only where permitted. Automated input may put your account at risk. Stay present and press **F9** to stop input immediately with the default key bindings.
+> This beta is unsigned. Verify your download before opening it. Use automation only where permitted. Stay present and press **F9** to stop input immediately with the default key bindings.
 
 ## First session
 
@@ -87,8 +88,12 @@ Thresholds come from this build’s catalog. A visually locked weight takes prec
 
 These defaults can be changed in Settings. Check that the emergency key is available before enabling input.
 
-## Support
+## Community and support
 
-[Report a bug](https://github.com/sandro170/spts-guardian-by-alpha/issues/new?template=bug_report.md) · [Request an FS feature](https://github.com/sandro170/spts-guardian-by-alpha/issues/new?template=feature_request.md) · [Troubleshooting](TROUBLESHOOTING.md) · [Security](SECURITY.md) · [Privacy](PRIVACY.md) · [Changelog](CHANGELOG.md)
+**[Join the official Discord](https://discord.gg/dU5cbvhYzG)** for setup help, suggestions, bug reports and beta news. Approved testers share beta feedback there.
+
+**[Únete al Discord oficial](https://discord.gg/dU5cbvhYzG)** para pedir ayuda, proponer mejoras, informar de errores y seguir las novedades de la beta.
+
+[Report a bug](https://github.com/Alpha1700/spts-guardian-by-alpha/issues/new?template=bug_report.md) · [Request an FS feature](https://github.com/Alpha1700/spts-guardian-by-alpha/issues/new?template=feature_request.md) · [Troubleshooting](TROUBLESHOOTING.md) · [Security](SECURITY.md) · [Privacy](PRIVACY.md) · [Changelog](CHANGELOG.md)
 
 This repository hosts documentation and release information. Application source is private. GitHub-generated source archives contain only the repository files. SPTS Guardian is independent of Roblox and the game’s developers.

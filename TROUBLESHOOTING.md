@@ -35,8 +35,14 @@ Close Guardian. Back up the data folder. Keep the same Windows user and use the 
 
 Cierra Guardian. Copia la carpeta de datos. Usa el mismo usuario de Windows y la versión compatible más reciente. No borres el esquema ni las copias. Informa del error sin adjuntar el perfil.
 
+## Ask the community · Pregunta a la comunidad
+
+Post in help-desk on the [official Discord](https://discord.gg/dU5cbvhYzG). Never share passwords, cookies, webhooks or your profile.
+
+Publica en ayuda en el [Discord oficial](https://discord.gg/dU5cbvhYzG). Nunca compartas contraseñas, cookies, webhooks ni tu perfil.
+
 ## Reporting a problem
 
-Use **Diagnostics**, then **About → Export checks**. Open the ZIP locally and review `checks.json`. Copy only relevant non-sensitive statuses into the [bug form](https://github.com/sandro170/spts-guardian-by-alpha/issues/new?template=bug_report.md). For security issues use [private reporting](SECURITY.md).
+Use **Diagnostics**, then **About → Export checks**. Open the ZIP locally and review `checks.json`. Copy only relevant non-sensitive statuses into the [bug form](https://github.com/Alpha1700/spts-guardian-by-alpha/issues/new?template=bug_report.md). For security issues use [private reporting](SECURITY.md).
 
 En **Diagnóstico**, ejecuta las comprobaciones. Abre **Acerca de → Exportar diagnóstico**. Revisa `checks.json` antes de compartir resultados. No subas tu perfil, credenciales ni imágenes personales.

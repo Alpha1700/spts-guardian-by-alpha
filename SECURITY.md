@@ -1,10 +1,10 @@
 # Security policy
 
-Alpha accepts reports for the current closed beta, **v1.0.0-beta.1**. Older builds may require an upgrade before a fix can be reproduced.
+Alpha accepts reports for the current closed beta, **v1.0.0-beta.2**. Older builds may require an upgrade before a fix can be reproduced.
 
 ## Report privately
 
-Use [GitHub private vulnerability reporting](https://github.com/sandro170/spts-guardian-by-alpha/security/advisories/new) if it is enabled. If unavailable, contact Alpha through the private channel that supplied your beta invitation. Do not post the details in an issue, discussion or public attachment.
+Use [GitHub private vulnerability reporting](https://github.com/Alpha1700/spts-guardian-by-alpha/security/advisories/new) if it is enabled. If unavailable, contact Alpha through the private channel that supplied your beta invitation. Do not post the details in an issue, discussion or public attachment.
 
 Include the version, Windows edition, affected component, expected behavior, impact and a minimal reproduction using disposable data. Remove usernames, local paths, account identifiers, screenshots, secrets and raw databases. Do not use another person’s account or data.
 

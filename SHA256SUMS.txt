@@ -1,2 +1,2 @@
-771501207003c0cb10e5d0c8e6ca93a1525965adf938dcaf9465ec39d607abf9  SPTS-Guardian-v1.0-Beta-Setup.exe
-86c342b19d39aa706d7748be3465de388cd418b434f8bfc8858270a53a84bb4b  SPTS-Guardian-v1.0-Beta-Portable.zip
+676526a265cac4a367ec801edf49d72320428842d49ebfb50bea79c5d473bdd4  SPTS-Guardian-v1.0-Beta-Setup.exe
+9dba94a80ef1b47540752e72464ce9d36179d1c7e6776031cb4bf1240094e31d  SPTS-Guardian-v1.0-Beta-Portable.zip
