@@ -6,7 +6,7 @@ Use 64-bit Windows 10 or 11 with the desktop Roblox client and English OCR suppo
 
 ## Verify the file
 
-Choose the [installer](https://github.com/sandro170/spts-guardian-by-alpha/releases/download/v1.0.0-beta.1/SPTS-Guardian-v1.0-Beta-Setup.exe) or [portable ZIP](https://github.com/sandro170/spts-guardian-by-alpha/releases/download/v1.0.0-beta.1/SPTS-Guardian-v1.0-Beta-Portable.zip) from the [beta release](https://github.com/sandro170/spts-guardian-by-alpha/releases/tag/v1.0.0-beta.1). Open PowerShell in your downloads folder. Run the command matching your file.
+Choose the [installer](https://github.com/Alpha1700/spts-guardian-by-alpha/releases/download/v1.0.0-beta.2/SPTS-Guardian-v1.0-Beta-Setup.exe) or [portable ZIP](https://github.com/Alpha1700/spts-guardian-by-alpha/releases/download/v1.0.0-beta.2/SPTS-Guardian-v1.0-Beta-Portable.zip) from the [beta release](https://github.com/Alpha1700/spts-guardian-by-alpha/releases/tag/v1.0.0-beta.2). Open PowerShell in your downloads folder. Run the command matching your file.
 
 ```powershell
 Get-FileHash -Algorithm SHA256 .\SPTS-Guardian-v1.0-Beta-Setup.exe
@@ -39,4 +39,4 @@ Compare all 64 characters with the matching entry in [SHA256SUMS.txt](../SHA256S
 ## Updating or removing
 Close the app first. Extract a new portable folder or rerun Setup. Keep local data private. Recheck calibration after display changes. To remove, turn off Launch with Windows, close Guardian, then remove the portable folder or installed app folder under `%LOCALAPPDATA%\Programs\SPTS Guardian` and its Start menu shortcut. Read [Privacy](../PRIVACY.md) before removing personal data.
 
-[Common problems](../TROUBLESHOOTING.md) · [Local data and removal](../PRIVACY.md)
+[Discord help](https://discord.gg/dU5cbvhYzG) · [Common problems](../TROUBLESHOOTING.md) · [Local data and removal](../PRIVACY.md)

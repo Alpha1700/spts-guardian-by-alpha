@@ -6,7 +6,7 @@ Usa Windows 10 u 11 de 64 bits y el cliente de escritorio de Roblox. Activa el O
 
 ## Comprueba el archivo
 
-Elige el [instalador](https://github.com/sandro170/spts-guardian-by-alpha/releases/download/v1.0.0-beta.1/SPTS-Guardian-v1.0-Beta-Setup.exe) o el [ZIP portátil](https://github.com/sandro170/spts-guardian-by-alpha/releases/download/v1.0.0-beta.1/SPTS-Guardian-v1.0-Beta-Portable.zip) de la [versión beta](https://github.com/sandro170/spts-guardian-by-alpha/releases/tag/v1.0.0-beta.1). Abre PowerShell en la carpeta de descargas y ejecuta el comando que corresponda.
+Elige el [instalador](https://github.com/Alpha1700/spts-guardian-by-alpha/releases/download/v1.0.0-beta.2/SPTS-Guardian-v1.0-Beta-Setup.exe) o el [ZIP portátil](https://github.com/Alpha1700/spts-guardian-by-alpha/releases/download/v1.0.0-beta.2/SPTS-Guardian-v1.0-Beta-Portable.zip) de la [versión beta](https://github.com/Alpha1700/spts-guardian-by-alpha/releases/tag/v1.0.0-beta.2). Abre PowerShell en la carpeta de descargas y ejecuta el comando que corresponda.
 
 ```powershell
 Get-FileHash -Algorithm SHA256 .\SPTS-Guardian-v1.0-Beta-Setup.exe
@@ -41,4 +41,4 @@ Cierra Guardian. Extrae la nueva versión en otra carpeta o vuelve a ejecutar el
 
 ![Calibración en español](../assets/calibration-es.png)
 
-[Solución de problemas](../TROUBLESHOOTING.md) · [Privacidad](../PRIVACY.md)
+[Ayuda en Discord](https://discord.gg/dU5cbvhYzG) · [Solución de problemas](../TROUBLESHOOTING.md) · [Privacidad](../PRIVACY.md)
