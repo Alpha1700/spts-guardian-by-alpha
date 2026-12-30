@@ -37,7 +37,7 @@ Cierra Guardian. Copia la carpeta de datos. Usa el mismo usuario de Windows y la
 
 ## Ask the community · Pregunta a la comunidad
 
-Post in help-desk on the [official Discord](https://discord.gg/dU5cbvhYzG). Never share passwords, cookies, webhooks or your profile.
+Open a ticket in create-ticket on the [official Discord](https://discord.gg/dU5cbvhYzG). Never share passwords, cookies, webhooks or your profile.
 
 Publica en ayuda en el [Discord oficial](https://discord.gg/dU5cbvhYzG). Nunca compartas contraseñas, cookies, webhooks ni tu perfil.
 

@@ -25,7 +25,7 @@ Stay present during the closed beta. Recording a 24–72 hour endurance session 
 No. This edition focuses exclusively on Fist Strength.
 
 ### Where can I get help or suggest something?
-Join the [official Discord](https://discord.gg/dU5cbvhYzG). Use help-desk for setup, bug-reports for faults and suggestions for ideas. Spanish speakers can use ayuda. / Únete al [Discord oficial](https://discord.gg/dU5cbvhYzG) y publica en ayuda.
+Join the [official Discord](https://discord.gg/dU5cbvhYzG). Use create-ticket for setup help, bug-reports for faults and suggestions for ideas. Spanish speakers can use ayuda. / Únete al [Discord oficial](https://discord.gg/dU5cbvhYzG) y publica en ayuda.
 
 ### Is Discord required?
 No. Skip the webhook step for local use. Never put a webhook in a GitHub issue.
