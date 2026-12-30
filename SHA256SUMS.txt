@@ -1,0 +1,2 @@
+771501207003c0cb10e5d0c8e6ca93a1525965adf938dcaf9465ec39d607abf9  SPTS-Guardian-v1.0-Beta-Setup.exe
+86c342b19d39aa706d7748be3465de388cd418b434f8bfc8858270a53a84bb4b  SPTS-Guardian-v1.0-Beta-Portable.zip
